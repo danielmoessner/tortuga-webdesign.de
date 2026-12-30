@@ -6,6 +6,8 @@ https://tortuga-webdesign.de/referenzen/  https://danielmoessner.de/projekte/  3
 https://tortuga-webdesign.de/was-macht-eine-gute-website-aus/  https://danielmoessner.de/hilfestellungen/was-macht-eine-gute-website-aus.pdf  301!
 https://tortuga-webdesign.de/leistungen/  https://danielmoessner.de/#leistungen  301!
 https://tortuga-webdesign.de/portfolio/  https://danielmoessner.de/projekte/  301!
+https://tortuga-webdesign.de/portfolio/:slug  https://danielmoessner.de/referenzen/:slug/  301!
+https://tortuga-webdesign.de/sitemap.xml  https://danielmoessner.de/sitemap-index.xml  301!
 https://tortuga-webdesign.de/*  https://danielmoessner.de/:splat  301!
 
 https://www.tortuga-webdesign.de/kontakt/  https://danielmoessner.de/#kontakt  301!
@@ -15,4 +17,6 @@ https://www.tortuga-webdesign.de/referenzen/  https://danielmoessner.de/projekte
 https://www.tortuga-webdesign.de/was-macht-eine-gute-website-aus/  https://danielmoessner.de/hilfestellungen/was-macht-eine-gute-website-aus.pdf  301!
 https://www.tortuga-webdesign.de/leistungen/  https://danielmoessner.de/#leistungen  301!
 https://www.tortuga-webdesign.de/portfolio/  https://danielmoessner.de/projekte/  301!
+https://www.tortuga-webdesign.de/portfolio/:slug  https://danielmoessner.de/referenzen/:slug/  301!
+https://www.tortuga-webdesign.de/sitemap.xml  https://danielmoessner.de/sitemap-index.xml  301!
 https://www.tortuga-webdesign.de/*  https://danielmoessner.de/:splat  301!
