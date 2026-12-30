@@ -1,0 +1,18 @@
+# Keep 2026.tortuga-webdesign.de on the original site. Match moved pages before the catch-all.
+https://tortuga-webdesign.de/kontakt/  https://danielmoessner.de/#kontakt  301!
+https://tortuga-webdesign.de/preise/  https://danielmoessner.de/#kontakt  301!
+https://tortuga-webdesign.de/ueber-uns/  https://danielmoessner.de/#ueber-mich  301!
+https://tortuga-webdesign.de/referenzen/  https://danielmoessner.de/projekte/  301!
+https://tortuga-webdesign.de/was-macht-eine-gute-website-aus/  https://danielmoessner.de/hilfestellungen/was-macht-eine-gute-website-aus.pdf  301!
+https://tortuga-webdesign.de/leistungen/  https://danielmoessner.de/#leistungen  301!
+https://tortuga-webdesign.de/portfolio/  https://danielmoessner.de/projekte/  301!
+https://tortuga-webdesign.de/*  https://danielmoessner.de/:splat  301!
+
+https://www.tortuga-webdesign.de/kontakt/  https://danielmoessner.de/#kontakt  301!
+https://www.tortuga-webdesign.de/preise/  https://danielmoessner.de/#kontakt  301!
+https://www.tortuga-webdesign.de/ueber-uns/  https://danielmoessner.de/#ueber-mich  301!
+https://www.tortuga-webdesign.de/referenzen/  https://danielmoessner.de/projekte/  301!
+https://www.tortuga-webdesign.de/was-macht-eine-gute-website-aus/  https://danielmoessner.de/hilfestellungen/was-macht-eine-gute-website-aus.pdf  301!
+https://www.tortuga-webdesign.de/leistungen/  https://danielmoessner.de/#leistungen  301!
+https://www.tortuga-webdesign.de/portfolio/  https://danielmoessner.de/projekte/  301!
+https://www.tortuga-webdesign.de/*  https://danielmoessner.de/:splat  301!
